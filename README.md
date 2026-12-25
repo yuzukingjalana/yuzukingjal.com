@@ -7,3 +7,12 @@
 好きな食べ物はピザです
 誕生日は8月31日です
 よろしくお願いします
+<img width="1680" height="1050" alt="boeing777 jal airplane" src="https://github.com/user-attachments/assets/c4f22530-e261-4996-9f09-09eaf7dfb81f" />
+<img width="640" height="640" alt="423" src="https://github.com/user-attachments/assets/5744e7e6-75d5-4b1b-b3e8-497734945807" />
+<img width="160" height="107" alt="544" src="https://github.com/user-attachments/assets/117ca8ce-a0c1-4feb-b7cc-735252d6e6f4" />
+<img width="640" height="640" alt="1189" src="https://github.com/user-attachments/assets/3f0b11b0-11f6-49ed-a8db-7eb17c94c936" />
+<img width="427" height="240" alt="558" src="https://github.com/user-attachments/assets/fc6d038b-fd42-4ec6-b9c8-4e83d5301486" />
+<img width="370" height="166" alt="2163" src="https://github.com/user-attachments/assets/7f11bcc1-22f3-4cf5-8b2c-f028dfd7308b" />
+羽田空港で撮った写真です
+# メールとコメントはこちらまで
+yuzuking@gmail.com
