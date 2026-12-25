@@ -1,4 +1,4 @@
-# yuzukingjal.com
+飛行機大好きです
 飛行機見に来てね
 自己紹介
 自分は飛行機大好きなyuzukingjalです
