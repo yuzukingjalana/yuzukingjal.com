@@ -15,10 +15,10 @@
 <img width="370" height="166" alt="2163" src="https://github.com/user-attachments/assets/7f11bcc1-22f3-4cf5-8b2c-f028dfd7308b" />
 # 羽田空港で撮った写真です↑
 # メールとコメントはこちらまで
-yuzukingjal@gmail.com
-yuzuking0381@gmail.com
-yuzu08312024@outlook.jp
-yuzukingjalana@gmail.com
-yuzujal0381@gmail.com
-#youtube
-https://www.youtube.com/@yuzu0831
+# yuzukingjal@gmail.com
+# yuzuking0381@gmail.com
+# yuzu08312024@outlook.jp
+# yuzukingjalana@gmail.com
+# yuzujal0381@gmail.com
+# youtube
+# https://www.youtube.com/@yuzu0831
