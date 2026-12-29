@@ -20,5 +20,5 @@
  yuzu08312024@outlook.jp
  yuzukingjalana@gmail.com
  yuzujal0381@gmail.com
- ♯ youtube
+ # youtube
 　https://www.youtube.com/@yuzu0831
