@@ -22,3 +22,8 @@
  yuzujal0381@gmail.com
  # youtube
 　https://www.youtube.com/@yuzu0831
+<title>Yuzuking | 飛行機好きの航空ファンサイト</title>
+
+<meta name="description" content="飛行機好きのYuzukingの公式サイト。自己紹介や飛行機の写真、航空機に関する情報を紹介しています。">
+
+<meta name="keywords" content="Yuzuking, yuzukingjal, 飛行機, 航空ファン, JAL, ANA, Boeing 737 MAX 8">
