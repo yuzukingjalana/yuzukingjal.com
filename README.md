@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="msvalidate.01" content="2230EE66C90E6673E226E2AC8C6AAE8D" />
 <title>yuzukingjal | 飛行機好きの航空ファンサイト</title>
 
 <meta name="description" content="yuzukingjalの飛行機ファンサイト。自己紹介や飛行機の写真を紹介しています。">
@@ -41,4 +41,4 @@ YouTubeチャンネルはこちら
 
 </body>
 </html>
-<meta name="msvalidate.01" content="2230EE66C90E6673E226E2AC8C6AAE8D" />
+
