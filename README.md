@@ -1,30 +1,43 @@
-# 飛行機大好きです
-<h1># 自己紹介</h1>
-<h2>自分は飛行機大好きなyuzukingjalです</h2>
-好きなことや趣味は飛行機を見ることです
-最近行った空港はCairns空港です
-一番好き案機体はBoeing737 max 8
-好きな食べ物はピザです
-誕生日は8月31日です
-よろしくお願いします
-<img width="1680" height="1050" alt="boeing777 jal airplane" src="https://github.com/user-attachments/assets/c4f22530-e261-4996-9f09-09eaf7dfb81f" />
-<img width="640" height="640" alt="423" src="https://github.com/user-attachments/assets/5744e7e6-75d5-4b1b-b3e8-497734945807" />
-<img width="160" height="107" alt="544" src="https://github.com/user-attachments/assets/117ca8ce-a0c1-4feb-b7cc-735252d6e6f4" />
-<img width="640" height="640" alt="1189" src="https://github.com/user-attachments/assets/3f0b11b0-11f6-49ed-a8db-7eb17c94c936" />
-<img width="427" height="240" alt="558" src="https://github.com/user-attachments/assets/fc6d038b-fd42-4ec6-b9c8-4e83d5301486" />
-<img width="370" height="166" alt="2163" src="https://github.com/user-attachments/assets/7f11bcc1-22f3-4cf5-8b2c-f028dfd7308b" />
-# 羽田空港で撮った写真です↑
-# メールとコメントはこちらまで
- yuzukingjal@gmail.com
- yuzuking0381@gmail.com
- yuzu08312024@outlook.jp
- yuzukingjalana@gmail.com
- yuzujal0381@gmail.com
- # youtube
-　https://www.youtube.com/@yuzu0831
-<title>Yuzuking | 飛行機好きの航空ファンサイト</title>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="飛行機好きのYuzukingの公式サイト。自己紹介や飛行機の写真、航空機に関する情報を紹介しています。">
+<title>yuzukingjal | 飛行機好きの航空ファンサイト</title>
 
-<meta name="keywords" content="Yuzuking, yuzukingjal, 飛行機, 航空ファン, JAL, ANA, Boeing 737 MAX 8">
 <meta name="description" content="yuzukingjalの飛行機ファンサイト。自己紹介や飛行機の写真を紹介しています。">
+
+</head>
+<body>
+
+<h1>飛行機大好きです | yuzukingjal</h1>
+<h2>自己紹介</h2>
+
+<p>自分は飛行機大好きなyuzukingjalです。</p>
+<p>好きなことや趣味は飛行機を見ることです。</p>
+<p>最近行った空港はCairns空港です。</p>
+<p>一番好きな機体はBoeing 737 MAX 8です。</p>
+<p>好きな食べ物はピザです。</p>
+<p>誕生日は8月31日です。</p>
+<p>よろしくお願いします！</p>
+<img width="4080" height="1836" alt="CONT_018_BURST20260727171538" src="https://github.com/user-attachments/assets/21b4dcf3-9803-4265-8433-26049300d317" />
+<img width="370" height="166" alt="2218" src="https://github.com/user-attachments/assets/3458f12f-454e-4c76-ab6f-e9a28a9f77af" />
+<img width="370" height="166" alt="2189" src="https://github.com/user-attachments/assets/6ab45e43-0096-4713-b9da-720c5cf77d51" />
+<h2>羽田空港で撮った写真です↑</h2>
+<h2>メールとコメントはこちらまで</h2>
+
+<p>yuzukingjal@gmail.com</p>
+<p>yuzuking0381@gmail.com</p>
+<p>yuzu08312024@outlook.jp</p>
+<p>yuzukingjalana@gmail.com</p>
+<p>yuzujal0381@gmail.com</p>
+
+<h2>YouTube</h2>
+
+<a href="https://www.youtube.com/@yuzu0831">
+YouTubeチャンネルはこちら
+</a>
+
+</body>
+</html>
