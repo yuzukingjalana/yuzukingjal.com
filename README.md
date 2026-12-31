@@ -1,6 +1,6 @@
 # 飛行機大好きです
 <h1># 自己紹介</h1>
-<h2>自分は飛行機大好きなyuzukingjalです
+<h2>自分は飛行機大好きなyuzukingjalです</h2>
 好きなことや趣味は飛行機を見ることです
 最近行った空港はCairns空港です
 一番好き案機体はBoeing737 max 8
@@ -13,7 +13,7 @@
 <img width="640" height="640" alt="1189" src="https://github.com/user-attachments/assets/3f0b11b0-11f6-49ed-a8db-7eb17c94c936" />
 <img width="427" height="240" alt="558" src="https://github.com/user-attachments/assets/fc6d038b-fd42-4ec6-b9c8-4e83d5301486" />
 <img width="370" height="166" alt="2163" src="https://github.com/user-attachments/assets/7f11bcc1-22f3-4cf5-8b2c-f028dfd7308b" />
-# 羽田空港で撮った写真です↑</h2>h 
+# 羽田空港で撮った写真です↑
 # メールとコメントはこちらまで
  yuzukingjal@gmail.com
  yuzuking0381@gmail.com
