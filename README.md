@@ -41,3 +41,4 @@ YouTubeチャンネルはこちら
 
 </body>
 </html>
+<meta name="msvalidate.01" content="2230EE66C90E6673E226E2AC8C6AAE8D" />
